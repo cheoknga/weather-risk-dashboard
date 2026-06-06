@@ -1,0 +1,11 @@
+# 資料檔案（不上傳，保護隱私）
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Streamlit
+.streamlit/secrets.toml

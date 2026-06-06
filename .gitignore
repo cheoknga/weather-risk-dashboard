@@ -1,5 +1,8 @@
-# 資料檔案（不上傳，保護隱私）
+# 資料檔案（只允許專案用的三個 CSV）
 *.csv
+!weather_warning_sales_monthly_modeling_table.csv
+!monthly_model_comparison_baseline_full_reduced.csv
+!monthly_prediction_result_baseline_full_reduced.csv
 
 # Python
 __pycache__/
